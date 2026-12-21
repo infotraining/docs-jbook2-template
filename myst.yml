@@ -32,7 +32,7 @@ project:
   toc:
     - file: index.md                      # the landing page
     - file: content/1_intro.md
-    - file: content/2_cheat_sheet.md
+    # - file: content/2_cheat_sheet.md
     
   abbreviations:
     STL: Standard Template Library
